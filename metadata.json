@@ -1,0 +1,6 @@
+{
+  "name": "The Rustic Pour",
+  "description": "A vibrant, modest coffee house in Yogyakarta, Indonesia serving small-batch Indonesian pour-overs, palm sugar espresso drinks, and warm house pastries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
